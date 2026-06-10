@@ -1,0 +1,6 @@
+crewai
+crewai-tools
+groq
+streamlit
+langchain_groq
+python-dotenv
